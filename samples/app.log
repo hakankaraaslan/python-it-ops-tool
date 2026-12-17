@@ -1,0 +1,4 @@
+2026-12-17 10:00:01 INFO service started
+2026-12-17 10:05:12 WARN disk usage above 70%
+2026-12-17 10:07:44 ERROR database connection refused
+2026-12-17 10:08:00 INFO retry succeeded
